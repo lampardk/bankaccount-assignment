@@ -28,6 +28,9 @@ public abstract class BankAccount {
         if(amount>this.balance) {
             System.out.println("Insufficient Balance! Your current balance is " + this.balance);
             history.add("Withdrawal Attempt failed Amount: " + amount);
+        } else if(amount<1) {
+            System.out.println("Error Cannot withrdaw amount " + amount);
+            history.add("Withdrawal Attempt failed Amount: " + amount);
         } else {
             this.balance -= amount;
             history.add("Withdrew " + amount);
