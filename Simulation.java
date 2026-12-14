@@ -1,5 +1,5 @@
 public class Simulation {
-    public void main() {
+    public static void main() {
         Savings svg = new Savings(1234, "Kevin", 6789);
         Current current = new Current(463, "Jules", 01111);
         Fixed fxd = new Fixed(7892453, "bhfvfb", 6743);
